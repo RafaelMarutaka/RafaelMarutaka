@@ -1,24 +1,15 @@
 <div align="center">
 
-# Rafael Marutaka
+# Filmes em Código
 
-**IA aplicada · Automação de marketing · Produtos digitais**
+103 estilos de vídeo feitos em código.
 
-Crio ferramentas para pesquisar ofertas, produzir conteúdo e organizar a execução de projetos.
+<p>
+  <a href="https://rafaelmarutaka.github.io/filmes-em-codigo-videos/#galeria"><img src="https://rafaelmarutaka.github.io/filmes-em-codigo-videos/posters/watercolor.jpg" width="31%" alt="Pincel de Aquarela"></a>
+  <a href="https://rafaelmarutaka.github.io/filmes-em-codigo-videos/#galeria"><img src="https://rafaelmarutaka.github.io/filmes-em-codigo-videos/posters/cel-anime-80s.jpg" width="31%" alt="Anime Anos 80"></a>
+  <a href="https://rafaelmarutaka.github.io/filmes-em-codigo-videos/#galeria"><img src="https://rafaelmarutaka.github.io/filmes-em-codigo-videos/posters/hd-2d.jpg" width="31%" alt="Pixel Art 2.5D"></a>
+</p>
 
-[Ver projetos ↓](#projetos-em-destaque) · [Instagram ↗](https://www.instagram.com/r.marutaka/)
+**[Assistir na galeria ↗](https://rafaelmarutaka.github.io/filmes-em-codigo-videos/#galeria)** &nbsp;·&nbsp; [Ver o código](https://github.com/RafaelMarutaka/filmes-em-codigo)
 
 </div>
-
----
-
-## Projetos em destaque
-
-| Projeto | O que você encontra |
-| :--- | :--- |
-| 🎬 **[Filmes em Código](https://github.com/RafaelMarutaka/filmes-em-codigo)** | Biblioteca de 103 estilos para criar vídeos curtos em código, com animação, narração e legendas. [Ver galeria ↗](https://rafaelmarutaka.github.io/filmes-em-codigo-videos/) |
-| ⚙️ **[Agência de Ofertas](https://github.com/RafaelMarutaka/agencia-de-ofertas)** | Fluxo de agentes de IA para pesquisar, montar e preparar a campanha de uma oferta digital. |
-| 🔎 **[Minerador de Oferta](https://github.com/RafaelMarutaka/minerador-de-oferta)** | Ferramenta para pesquisar anúncios públicos da Meta por palavra-chave e país e comparar criativos e destinos. |
-| 🗓️ **[Planner com IA](https://github.com/RafaelMarutaka/planner-com-ia)** | Assistente que transforma um objetivo em tarefas no Notion e ajuda a revisar o plano conforme a rotina. |
-
-**[Ver todos os repositórios →](https://github.com/RafaelMarutaka?tab=repositories)**
