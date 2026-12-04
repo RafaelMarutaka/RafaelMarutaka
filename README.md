@@ -12,22 +12,22 @@
 
 ## Sobre mim
 
-Trabalho com produtos digitais e escrevo ferramentas para resolver problemas que encontro no caminho. Uma das perguntas que me levou a criar agentes de IA foi bem prática. Se eu mudar uma decisão sobre o produto hoje, como descubro o que preciso rever na página de vendas, no anúncio e na conversa com o cliente?
-
-Na **Agência de Ofertas**, cada escolha fica registrada junto da referência que a motivou. Isso muda meu jeito de trabalhar. Posso comparar propostas, escolher uma direção e, dias depois, retomar o raciocínio sem reconstruir uma conversa inteira. É também o que procuro nas *skills* que escrevo para o Claude Code. Quero conseguir abrir o resultado de uma etapa, entender como ele foi produzido e ajustar o que vai para a próxima.
-
-Também gosto de usar código para contar histórias. No **Filmes em Código**, uma das partes mais interessantes é escolher a linguagem visual antes de montar as cenas. Uma história contada em aquarela pede outro ritmo quando vira um RPG em pixel art. Na galeria, dá para comparar como a mesma ideia ganha outro ritmo em cada estilo.
+Crio agentes de IA para o meu trabalho com produtos digitais. O que mais me interessa é a passagem de uma etapa para outra. Exploro como uma referência de mercado vira um briefing que dá para revisar, ou como uma frase de roteiro vira uma cena com imagem, voz e legenda.
 
 ## Projetos em destaque
 
 ### Agência de Ofertas
 
-Meu projeto principal. A partir de um nicho ou de uma referência, **agentes no Claude Code** pesquisam o mercado e preparam a ficha do produto, a página ou o fluxo de WhatsApp e os criativos. Eu escolho o caminho, aprovo a ficha e uso o plano final para montar a campanha na Meta.
+Construí a Agência de Ofertas para operar campanhas de **direct response**. A pesquisa captura as palavras que o comprador usa para descrever o problema. É daí que saem a promessa da oferta, o gancho do anúncio e a demonstração que sustenta a venda. Cada peça leva essa mesma ideia até o checkout.
+
+A parte mais difícil vem depois do clique. Um anúncio pode atrair tráfego barato e ainda sair caro por comprador. A agência cruza o custo do criativo com a retenção no vídeo de vendas, os pedidos pagos e a margem depois da mídia. Quando decido qual ângulo escalar, consigo voltar à versão exata da oferta que gerou aquele resultado.
 
 [![Explorar a Agência de Ofertas](./assets/explorar-agencia.svg)](https://github.com/RafaelMarutaka/agencia-de-ofertas)
 
 ### Filmes em Código
 
-Uma biblioteca de **estilos visuais** para criar curtas com animação, narração e legendas. Na galeria dá para assistir aos resultados. No repositório, cada estilo tem um guia de direção e código de demonstração.
+Transformei direção de arte em código para produzir **curtas com linguagem visual própria**. Num cinejornal, o corte acompanha a cadência da locução. Numa xilogravura, a imagem depende do contraste e do desenho das hachuras. Cada estilo tem regras de composição, movimento, tipografia e som que orientam o filme do primeiro ao último quadro.
+
+O motor de renderização reúne animação, voz e legendas no tempo da cena. Cada curta fica ao lado do código que o produziu. Posso abrir uma sequência, mudar o instante de um corte e renderizar outra versão para comparar o efeito.
 
 [![Assistir aos filmes da galeria](./assets/assistir-galeria.svg)](https://rafaelmarutaka.github.io/filmes-em-codigo-videos/) &nbsp; [![Ver o código da biblioteca](./assets/ver-codigo.svg)](https://github.com/RafaelMarutaka/filmes-em-codigo)
