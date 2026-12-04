@@ -1,37 +1,37 @@
 <p align="center">
-  <a href="https://br.pinterest.com/pin/1020206121849184204/"><img src="./assets/pinterest-header.gif" width="520" alt="Animação do Pinterest"></a>
+  <a href="https://br.pinterest.com/pin/1020206121849184204/"><img src="./assets/pinterest-header.gif" width="520" alt="Animated profile banner"></a>
 </p>
 
 <h1 align="center">Rafael Marutaka</h1>
 
-<p align="center">Agentes de IA, produtos digitais e filmes feitos com código.</p>
+<p align="center">AI agents, digital products, and films made with code.</p>
 
 <p align="center">
-  <a href="https://www.instagram.com/r.marutaka/"><img src="./assets/instagram.svg" width="142" height="34" alt="Instagram de Rafael Marutaka (@r.marutaka)"></a>
+  <a href="https://www.instagram.com/r.marutaka/"><img src="./assets/instagram.svg" width="142" height="34" alt="Rafael Marutaka on Instagram (@r.marutaka)"></a>
 </p>
 
-## Sobre mim
+## About me
 
-Trabalho com direct response e escrevo o software que uso na operação. Antes de colocar mais verba numa oferta, quero saber o que fez a venda acontecer. Qual promessa trouxe o comprador? Ele chegou a ver a demonstração? Quanto sobrou daquela venda depois da mídia? As respostas mudam o que eu faço com o próximo real.
+I work in direct response and write the software I use to run my campaigns. Before I spend more on an offer, I want to know what drove the sale. What promise caught the buyer’s attention? Did they watch the product demo? How much of the margin was left after ad spend? Those answers shape where I spend next.
 
-Foi daí que vieram meus agentes de IA. Construí as ferramentas que eu queria ter quando revisasse uma campanha. Nelas, vejo o anúncio que rodou, a página que o público viu e as decisões que tomei naquela versão, lado a lado. Se um criativo volta a funcionar semanas depois, consigo recuperar o raciocínio que levou até ele e escolher o que vale testar de novo.
+That’s why I built my own AI agents. When I review a campaign, I can pull up the ad that ran, the page buyers saw, and the decisions I made at the time. If an ad starts converting again weeks later, I can trace it back to the idea behind it and decide what’s worth testing next.
 
-Também gosto do detalhe que só aparece na edição. Às vezes a ideia está certa e a demonstração entra tarde demais. Fazer filmes com código me dá liberdade para mexer nesse instante, renderizar a cena e assistir à diferença.
+I also like the details you only notice in the edit. Sometimes the idea works, but the demo comes in a beat too late. Making films with code lets me move that cue, render the scene again, and see what the timing changes.
 
-## Projetos em destaque
+## Featured projects
 
 ### Agência de Ofertas
 
-Construí a Agência de Ofertas para operar campanhas de **direct response**. A pesquisa captura as palavras que o comprador usa para descrever o problema. É daí que saem a promessa da oferta, o gancho do anúncio e a demonstração que sustenta a venda. Cada peça leva essa mesma ideia até o checkout.
+I built Agência de Ofertas to run **direct response campaigns**. The research starts with the words buyers use to describe their problem. That language shapes the offer’s promise, the hook that opens the ad, and the demo that makes the case for buying. The same idea carries through to checkout.
 
-A parte mais difícil vem depois do clique. Um anúncio pode atrair tráfego barato e ainda sair caro por comprador. A agência cruza o custo do criativo com a retenção no vídeo de vendas, os pedidos pagos e a margem depois da mídia. Quando decido qual ângulo escalar, consigo voltar à versão exata da oferta que gerou aquele resultado.
+The harder work starts after the click. An ad can bring in cheap traffic and still be expensive per buyer. The system brings together spend by ad, viewer retention on the sales video, paid orders, and margin after ad spend. When I’m deciding which angle to scale, I can look up the exact version of the offer that produced the result.
 
-[![Explorar a Agência de Ofertas](./assets/explorar-agencia.svg)](https://github.com/RafaelMarutaka/agencia-de-ofertas)
+[![Explore Agência de Ofertas](./assets/explorar-agencia.svg)](https://github.com/RafaelMarutaka/agencia-de-ofertas)
 
 ### Filmes em Código
 
-Transformei direção de arte em código para produzir **curtas com linguagem visual própria**. Num cinejornal, o corte acompanha a cadência da locução. Numa xilogravura, a imagem depende do contraste e do desenho das hachuras. Cada estilo tem regras de composição, movimento, tipografia e som que orientam o filme do primeiro ao último quadro.
+I turn art direction into code to make **short films with a distinct visual style**. In a newsreel, the cuts follow the cadence of the voice-over. In a woodcut, the image takes shape through contrast and hatching. Each style has its own rules for composition, movement, typography, and sound, from the opening frame to the last.
 
-O motor de renderização reúne animação, voz e legendas no tempo da cena. Cada curta fica ao lado do código que o produziu. Posso abrir uma sequência, mudar o instante de um corte e renderizar outra versão para comparar o efeito.
+The rendering engine keeps animation, narration, and captions in sync. Each film lives alongside the code that produced it, so I can open a sequence, shift a cut, and render another version to see how it plays.
 
-[![Assistir aos filmes da galeria](./assets/assistir-galeria.svg)](https://rafaelmarutaka.github.io/filmes-em-codigo-videos/) &nbsp; [![Ver o código da biblioteca](./assets/ver-codigo.svg)](https://github.com/RafaelMarutaka/filmes-em-codigo)
+[![Watch the films](./assets/assistir-galeria.svg)](https://rafaelmarutaka.github.io/filmes-em-codigo-videos/) &nbsp; [![View the library source code](./assets/ver-codigo.svg)](https://github.com/RafaelMarutaka/filmes-em-codigo)
