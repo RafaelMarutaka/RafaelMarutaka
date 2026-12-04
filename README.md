@@ -16,18 +16,18 @@ Trabalho com produtos digitais e escrevo ferramentas para resolver problemas que
 
 Na **Agência de Ofertas**, cada escolha fica registrada junto da referência que a motivou. Isso muda meu jeito de trabalhar. Posso comparar propostas, escolher uma direção e, dias depois, retomar o raciocínio sem reconstruir uma conversa inteira. É também o que procuro nas *skills* que escrevo para o Claude Code. Quero conseguir abrir o resultado de uma etapa, entender como ele foi produzido e ajustar o que vai para a próxima.
 
-Também gosto de usar código para contar histórias. No **Filmes em Código**, uma das partes mais interessantes é escolher a linguagem visual antes de montar as cenas. Uma história contada em aquarela pede outro ritmo quando vira um RPG em pixel art. Ter os dois exemplos lado a lado na galeria diz mais sobre essa escolha do que uma lista de efeitos.
+Também gosto de usar código para contar histórias. No **Filmes em Código**, uma das partes mais interessantes é escolher a linguagem visual antes de montar as cenas. Uma história contada em aquarela pede outro ritmo quando vira um RPG em pixel art. Na galeria, dá para comparar como a mesma ideia ganha outro ritmo em cada estilo.
 
 ## Projetos em destaque
 
 ### Agência de Ofertas
 
-Meu projeto principal. A partir de um nicho ou de uma referência, **17 agentes no Claude Code** pesquisam o mercado e preparam a ficha do produto, a página ou o fluxo de WhatsApp e os criativos. Eu escolho o caminho, aprovo a ficha e uso o plano final para montar a campanha na Meta.
+Meu projeto principal. A partir de um nicho ou de uma referência, **agentes no Claude Code** pesquisam o mercado e preparam a ficha do produto, a página ou o fluxo de WhatsApp e os criativos. Eu escolho o caminho, aprovo a ficha e uso o plano final para montar a campanha na Meta.
 
 [![Explorar a Agência de Ofertas](./assets/explorar-agencia.svg)](https://github.com/RafaelMarutaka/agencia-de-ofertas)
 
 ### Filmes em Código
 
-Uma biblioteca de **103 estilos visuais** para criar curtas com animação, narração e legendas. Na galeria dá para assistir aos resultados. No repositório, cada estilo tem um guia de direção e código de demonstração.
+Uma biblioteca de **estilos visuais** para criar curtas com animação, narração e legendas. Na galeria dá para assistir aos resultados. No repositório, cada estilo tem um guia de direção e código de demonstração.
 
-[![Assistir aos filmes da galeria](./assets/assistir-galeria.svg)](https://rafaelmarutaka.github.io/filmes-em-codigo-videos/) &nbsp; [Ver o código da biblioteca ↗](https://github.com/RafaelMarutaka/filmes-em-codigo)
+[![Assistir aos filmes da galeria](./assets/assistir-galeria.svg)](https://rafaelmarutaka.github.io/filmes-em-codigo-videos/) &nbsp; [![Ver o código da biblioteca](./assets/ver-codigo.svg)](https://github.com/RafaelMarutaka/filmes-em-codigo)
