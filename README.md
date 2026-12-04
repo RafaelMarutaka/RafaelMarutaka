@@ -4,20 +4,30 @@
 
 <h1 align="center">Rafael Marutaka</h1>
 
+<p align="center">Agentes de IA, produtos digitais e filmes feitos com código.</p>
+
 <p align="center">
-  <a href="https://www.instagram.com/r.marutaka/">Instagram</a>
+  <a href="https://www.instagram.com/r.marutaka/"><img src="./assets/instagram.svg" width="142" height="34" alt="Instagram de Rafael Marutaka (@r.marutaka)"></a>
 </p>
 
-Crio agentes de IA para o meu trabalho com produtos digitais. O que mais me interessa é a passagem de uma etapa para outra. Exploro como uma referência de mercado vira um briefing que dá para revisar, ou como uma frase de roteiro vira uma cena com imagem, voz e legenda.
+## Sobre mim
 
-## [Agência de Ofertas](https://github.com/RafaelMarutaka/agencia-de-ofertas)
+Trabalho com produtos digitais e escrevo ferramentas para resolver problemas que encontro no caminho. Uma das perguntas que me levou a criar agentes de IA foi bem prática. Se eu mudar uma decisão sobre o produto hoje, como descubro o que preciso rever na página de vendas, no anúncio e na conversa com o cliente?
 
-Meu projeto principal reúne **17 agentes no Claude Code** para preparar ofertas de baixo ticket. Eu escolho a referência e aprovo a proposta. A partir dessas decisões, os agentes preparam a ficha do produto, a página de vendas ou o fluxo de WhatsApp, os criativos e as instruções para montar a campanha na Meta.
+Na **Agência de Ofertas**, cada escolha fica registrada junto da referência que a motivou. Isso muda meu jeito de trabalhar. Posso comparar propostas, escolher uma direção e, dias depois, retomar o raciocínio sem reconstruir uma conversa inteira. É também o que procuro nas *skills* que escrevo para o Claude Code. Quero conseguir abrir o resultado de uma etapa, entender como ele foi produzido e ajustar o que vai para a próxima.
 
-Cada oferta guarda o histórico das escolhas. Assim, quando preciso revisar um anúncio, consigo voltar à referência que orientou o texto.
+Também gosto de usar código para contar histórias. No **Filmes em Código**, uma das partes mais interessantes é escolher a linguagem visual antes de montar as cenas. Uma história contada em aquarela pede outro ritmo quando vira um RPG em pixel art. Ter os dois exemplos lado a lado na galeria diz mais sobre essa escolha do que uma lista de efeitos.
 
-## [Filmes em Código](https://github.com/RafaelMarutaka/filmes-em-codigo)
+## Projetos em destaque
 
-Uma biblioteca de **103 estilos visuais** para criar curtas com código. Escolho um estilo, descrevo a história e o Claude monta as cenas com animação, narração e legendas. A galeria mostra como isso fica na tela, de uma aquarela a um RPG em pixel art.
+### Agência de Ofertas
 
-[Assistir aos filmes da galeria →](https://rafaelmarutaka.github.io/filmes-em-codigo-videos/)
+Meu projeto principal. A partir de um nicho ou de uma referência, **17 agentes no Claude Code** pesquisam o mercado e preparam a ficha do produto, a página ou o fluxo de WhatsApp e os criativos. Eu escolho o caminho, aprovo a ficha e uso o plano final para montar a campanha na Meta.
+
+[![Explorar a Agência de Ofertas](./assets/explorar-agencia.svg)](https://github.com/RafaelMarutaka/agencia-de-ofertas)
+
+### Filmes em Código
+
+Uma biblioteca de **103 estilos visuais** para criar curtas com animação, narração e legendas. Na galeria dá para assistir aos resultados. No repositório, cada estilo tem um guia de direção e código de demonstração.
+
+[![Assistir aos filmes da galeria](./assets/assistir-galeria.svg)](https://rafaelmarutaka.github.io/filmes-em-codigo-videos/) &nbsp; [Ver o código da biblioteca ↗](https://github.com/RafaelMarutaka/filmes-em-codigo)
