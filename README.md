@@ -12,7 +12,11 @@
 
 ## Sobre mim
 
-Crio agentes de IA para o meu trabalho com produtos digitais. O que mais me interessa é a passagem de uma etapa para outra. Exploro como uma referência de mercado vira um briefing que dá para revisar, ou como uma frase de roteiro vira uma cena com imagem, voz e legenda.
+Trabalho com direct response e escrevo o software que uso na operação. Antes de colocar mais verba numa oferta, quero saber o que fez a venda acontecer. Qual promessa trouxe o comprador? Ele chegou a ver a demonstração? Quanto sobrou daquela venda depois da mídia? As respostas mudam o que eu faço com o próximo real.
+
+Foi daí que vieram meus agentes de IA. Construí as ferramentas que eu queria ter quando revisasse uma campanha. Nelas, vejo o anúncio que rodou, a página que o público viu e as decisões que tomei naquela versão, lado a lado. Se um criativo volta a funcionar semanas depois, consigo recuperar o raciocínio que levou até ele e escolher o que vale testar de novo.
+
+Também gosto do detalhe que só aparece na edição. Às vezes a ideia está certa e a demonstração entra tarde demais. Fazer filmes com código me dá liberdade para mexer nesse instante, renderizar a cena e assistir à diferença.
 
 ## Projetos em destaque
 
