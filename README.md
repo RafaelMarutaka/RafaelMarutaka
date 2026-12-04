@@ -26,7 +26,7 @@ I built Agência de Ofertas to run **direct response campaigns**. The research s
 
 The harder work starts after the click. An ad can bring in cheap traffic and still be expensive per buyer. The system brings together spend by ad, viewer retention on the sales video, paid orders, and margin after ad spend. When I’m deciding which angle to scale, I can look up the exact version of the offer that produced the result.
 
-[![Explore Agência de Ofertas](./assets/explorar-agencia.svg)](https://github.com/RafaelMarutaka/agencia-de-ofertas)
+[![Explore Agência de Ofertas](https://raw.githubusercontent.com/RafaelMarutaka/RafaelMarutaka/221ea09d927e13e5ee8a807e2698f7436306b7e7/assets/explorar-agencia.svg)](https://github.com/RafaelMarutaka/agencia-de-ofertas)
 
 ### Filmes em Código
 
@@ -34,4 +34,4 @@ I turn art direction into code to make **short films with a distinct visual styl
 
 The rendering engine keeps animation, narration, and captions in sync. Each film lives alongside the code that produced it, so I can open a sequence, shift a cut, and render another version to see how it plays.
 
-[![Watch the films](./assets/assistir-galeria.svg)](https://rafaelmarutaka.github.io/filmes-em-codigo-videos/) &nbsp; [![View the library source code](./assets/ver-codigo.svg)](https://github.com/RafaelMarutaka/filmes-em-codigo)
+[![Watch the films](https://raw.githubusercontent.com/RafaelMarutaka/RafaelMarutaka/221ea09d927e13e5ee8a807e2698f7436306b7e7/assets/assistir-galeria.svg)](https://rafaelmarutaka.github.io/filmes-em-codigo-videos/) &nbsp; [![View the library source code](./assets/ver-codigo.svg)](https://github.com/RafaelMarutaka/filmes-em-codigo)
