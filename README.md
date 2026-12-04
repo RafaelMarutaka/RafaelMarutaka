@@ -8,10 +8,16 @@
   <a href="https://www.instagram.com/r.marutaka/">Instagram</a>
 </p>
 
-## About me
+Crio agentes de IA para o meu trabalho com produtos digitais. O que mais me interessa é a passagem de uma etapa para outra. Exploro como uma referência de mercado vira um briefing que dá para revisar, ou como uma frase de roteiro vira uma cena com imagem, voz e legenda.
 
-I build AI systems that turn complex, multi-stage work into repeatable operations. I design the agents, tools, and handoffs that connect research, decision-making, and execution. Each stage gets defined inputs, an expected output, and a checkpoint where its work can be reviewed before the next step.
+## [Agência de Ofertas](https://github.com/RafaelMarutaka/agencia-de-ofertas)
 
-One of my workflows coordinates **16 specialized agents** across market research, product development, creative production, and campaign preparation. Independent tasks run in parallel, their outputs come together for review, and publishing requires human approval.
+Meu projeto principal reúne **17 agentes no Claude Code** para preparar ofertas de baixo ticket. Eu escolho a referência e aprovo a proposta. A partir dessas decisões, os agentes preparam a ficha do produto, a página de vendas ou o fluxo de WhatsApp, os criativos e as instruções para montar a campanha na Meta.
 
-I also build reusable AI skills for planning, research, and content production. I focus on how context moves between stages, how the system handles missing information, and how to make the result traceable when something needs to be revised. I use these workflows in my own digital product work and refine them as I find where they break down.
+Cada oferta guarda o histórico das escolhas. Assim, quando preciso revisar um anúncio, consigo voltar à referência que orientou o texto.
+
+## [Filmes em Código](https://github.com/RafaelMarutaka/filmes-em-codigo)
+
+Uma biblioteca de **103 estilos visuais** para criar curtas com código. Escolho um estilo, descrevo a história e o Claude monta as cenas com animação, narração e legendas. A galeria mostra como isso fica na tela, de uma aquarela a um RPG em pixel art.
+
+[Assistir aos filmes da galeria →](https://rafaelmarutaka.github.io/filmes-em-codigo-videos/)
