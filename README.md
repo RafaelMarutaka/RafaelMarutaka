@@ -12,7 +12,7 @@
 
 ## About me
 
-I work in digital marketing and direct response in Brazil and international markets. I create and sell digital information products, from the first idea to checkout. I combine paid media, copywriting, and AI automation to test offers and turn clicks into sales.
+I write the software I use to run my direct response campaigns. I build AI agents that help me research offers and trace a sale back to the ad and landing page that drove it. I also make short films with code, where I can change the timing of a cut and render it again to see how it plays.
 
 ## Featured projects
 
