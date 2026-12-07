@@ -4,7 +4,7 @@
 
 <h1 align="center">Rafael Marutaka</h1>
 
-<p align="center">AI agents, digital products, and films made with code.</p>
+<p align="center">AI agents, digital products, and videos made with code.</p>
 
 <p align="center">
   <a href="https://www.instagram.com/r.marutaka/"><img src="./assets/instagram.svg" width="142" height="34" alt="Rafael Marutaka on Instagram (@r.marutaka)"></a>
@@ -12,18 +12,18 @@
 
 ## About me
 
-I enjoy building software with Claude Code and Codex. I create AI agents that help me with everyday tasks at work and in my personal life.
+I enjoy building software with Claude Code and Codex. I like taking a task I do often and turning it into a tool I can keep using. I build AI agents that help me research offers, organize campaign tests, and review results at work. I use them in my personal life too, to organize information and help with everyday tasks.
 
 ## Featured projects
 
 ### Agência de Ofertas
 
-I built a multi-agent system for Claude Code to research low-ticket offers and help manage direct response campaigns. It analyzes competing offers and audience language, then prepares sales pages, WhatsApp flows, checkouts, and ad creatives. Once I launch a campaign, it reviews the results and recommends what to pause, retest, or scale.
+Agência de Ofertas is a system of AI agents for Claude Code that researches direct response offers and supports campaign management. It studies competing offers and how buyers talk about their problems, then uses that research to prepare sales pages, WhatsApp flows, checkouts, and ad creatives. After launch, it reviews campaign performance and recommends what to pause, retest, or scale.
 
 [![Explore Agência de Ofertas](https://raw.githubusercontent.com/RafaelMarutaka/RafaelMarutaka/221ea09d927e13e5ee8a807e2698f7436306b7e7/assets/explorar-agencia.svg)](https://github.com/RafaelMarutaka/agencia-de-ofertas)
 
 ### Filmes em Código
 
-I built a system for making short films with code. I use JavaScript to animate scenes and Python to process audio and subtitles.
+Filmes em Código gives AI agents visual style guides and reusable code so they can turn a prompt into animations and videos. Agents use JavaScript to build and animate scenes, and Python tools handle audio and subtitles.
 
 [![Watch the films](https://raw.githubusercontent.com/RafaelMarutaka/RafaelMarutaka/221ea09d927e13e5ee8a807e2698f7436306b7e7/assets/assistir-galeria.svg)](https://rafaelmarutaka.github.io/filmes-em-codigo-videos/) &nbsp; [![View the library source code](./assets/ver-codigo.svg)](https://github.com/RafaelMarutaka/filmes-em-codigo)
