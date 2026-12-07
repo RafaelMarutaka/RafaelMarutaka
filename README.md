@@ -24,6 +24,6 @@ I built a system with AI agents to research offers and run my direct response ca
 
 ### Filmes em Código
 
-I make short films with code. The rendering engine keeps animation, narration, and captions in sync, so I can adjust a cut and render a new version to see how it plays.
+I built a system for making short films with code. It renders scenes with animation, voice-over, and captions in sync, so I can change the timing of a cut in code and render a new version.
 
 [![Watch the films](https://raw.githubusercontent.com/RafaelMarutaka/RafaelMarutaka/221ea09d927e13e5ee8a807e2698f7436306b7e7/assets/assistir-galeria.svg)](https://rafaelmarutaka.github.io/filmes-em-codigo-videos/) &nbsp; [![View the library source code](./assets/ver-codigo.svg)](https://github.com/RafaelMarutaka/filmes-em-codigo)
